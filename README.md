@@ -5,9 +5,13 @@ Student ID: 22433455
 Repository:https://github.com/JaycnCodes/dcit201-assignment1-java-22433455
 
 How to run
-Each question compiles and runs on its own. First open a terminal and go into the repository folder 
+
+Each question compiles and runs on its own. 
+First open a terminal and go into the repository folder 
 cd dcit201-assignment1-java-22433455
-Then, for each question, go into its folder, compile and run
+
+Then, for each question, go into its folder, compile and run.
+
 Question 1 Encapsulation: cd q1-encapsulation, javac *.java, java WalletTest
 Question 2 Inheritance: cd q2-inheritance, javac *.java, java VehicleTest
 Question 3 Polymorphism: cd q3-polymorphism, javac *.java, java PayrollTest
