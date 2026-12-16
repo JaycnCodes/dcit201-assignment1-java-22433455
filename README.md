@@ -13,8 +13,12 @@ cd dcit201-assignment1-java-22433455
 Then, for each question, go into its folder, compile and run.
 
 Question 1 Encapsulation: cd q1-encapsulation, javac *.java, java WalletTest
+
+
 Question 2 Inheritance: cd q2-inheritance, javac *.java, java VehicleTest
+
 Question 3 Polymorphism: cd q3-polymorphism, javac *.java, java PayrollTest
+
 Question 4 Abstraction: cd q4-abstraction, javac *.java, java NotificationTest
 
 Question 1: Encapsulation(Mobile Money Wallet) Output:
